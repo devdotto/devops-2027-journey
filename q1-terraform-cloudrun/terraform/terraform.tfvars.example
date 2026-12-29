@@ -1,0 +1,7 @@
+project_id          = "your-gcp-project-id"
+region              = "asia-southeast1"
+repository_id       = "devops-2027-apps"
+service_name        = "devops-2027-q1-api"
+container_image     = "asia-southeast1-docker.pkg.dev/your-gcp-project-id/devops-2027-apps/q1-api:v1"
+environment         = "dev"
+allow_public_access = true
